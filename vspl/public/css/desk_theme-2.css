@@ -1,0 +1,75 @@
+.navbar {
+    background-image: linear-gradient(93deg, rgba(255, 255, 255, 0) 18%, rgb(0 57 116 / 80%) 53%);
+    box-shadow: 2px 3px 4px rgba(0, 0, 0, .1);
+    min-height: 60px;
+}
+.navbar .btn-reset.nav-link {
+    color: #fff;
+    font-weight: 500;
+}
+.navbar .btn-reset.nav-link .es-icon,
+.navbar .notifications-seen .es-icon {
+    fill: #fff;
+    stroke: #fff !important;
+}
+
+.navbar-home img {
+    max-height: unset;
+    width: 140px;
+}
+.widget.shortcut-widget-box:hover .widget-title{
+    color: #033b75 !important;
+    font-weight: 600;
+}
+.widget.shortcut-widget-box:hover .es-icon {
+    fill: #033b75 !important;
+    stroke: #033b75 !important;
+}
+.widget.shortcut-widget-box {
+    min-height: 23px;
+}
+
+.widget.links-widget-box {
+      padding: 10px 10px 10px 0;
+    background: #e3e9f0;
+}
+.widget .widget-head {
+  padding-left: 10px;
+}
+.widget.links-widget-box .link-item .link-content {
+    height: 28px;
+    padding-left: 10px;
+    transition: all 0.3s ease;
+}
+.widget.links-widget-box .link-item .link-content:hover {
+        background-color: #003974cc !important;
+    font-weight: 600;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 0 5px 5px 0;
+}
+.widget.links-widget-box .link-item .link-content:hover .es-icon {
+    fill: #fff !important;
+    stroke: #fff !important;
+}
+body[data-path="login"] .navbar {
+    display: none !important;
+}
+
+.user-role-badge {
+    background-color: #f0f4f8; /* Light grey background */
+    color: #1a5fb4;           /* ERPNext Blue */
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-right: 15px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #d1d8dd;
+    white-space: nowrap;
+}
+
+/* Optional: Different colors for different roles */
+[data-role="Instructor"] .user-role-badge { color: #2ecc71; }
+[data-role="Location Head"] .user-role-badge { color: #e67e22; }

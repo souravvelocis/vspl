@@ -1,0 +1,9 @@
+/* This is a diagnostic style. It will make the form background yellow. */
+.form-layout .form-page {
+    background-color: #fffbe6 !important;
+}
+
+/* This will make the main container of the page have a red border. */
+.layout-main-section {
+    border: 3px solid red !important;
+}

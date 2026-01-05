@@ -1,0 +1,37 @@
+.navbar, .toggle-password {display: none !important;}
+#page-login {
+    background-image: url("../images/login-bg-1.jpg") !important;
+    background-size: cover !important;
+    height: 100%;
+        display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+#page-login .for-login {
+    background: #fff;
+    max-width: 500px;
+    width: 500px;
+    margin: 10px auto;
+    border-radius: 5px;
+}
+.for-login .page-card {
+    max-width: 100%;
+    border: 0 !important;
+    padding: 10px 0 40px 0 !important;
+}
+.for-login .page-card form {
+    max-width: 400px !important;
+}
+.for-login .page-card .page-card-body .field-icon {
+    top: 15px !important;
+}
+.for-login .page-card .page-card-body .email-field input, 
+.for-login .page-card .page-card-body .password-field input {
+    height: 45px !important;
+}
+.for-login .page-card-actions button {
+    height: 45px;
+    background: #003975;
+    font-size: 16px;
+}

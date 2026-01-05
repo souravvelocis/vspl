@@ -24,9 +24,28 @@ app_license = "mit"
 # Includes in <head>
 # ------------------
 
+app_include_files = [
+    "vspl/overrides.py"
+]
+
+app_include_css = "/assets/vspl/css/desk_theme-2.css"
+web_include_css = "/assets/vspl/css/login_page9.css"
+
+# override_js = {
+#     "/frappe/public/js/frappe/views/workspace/workspace.js": "/vspl/public/js/workspace_custom.js",
+# }
+
+desk_include_js = [
+    "/assets/vspl/js/desk/custom.js"
+]
+
+# app_include_css = "/assets/vspl/css/custom.css"
+# app_include_js = "/assets/vspl/js/login_branding.js"
+
+
 # include js, css files in header of desk.html
 # app_include_css = "/assets/vspl/css/vspl.css"
-# app_include_js = "/assets/vspl/js/vspl.js"
+# app_include_js = "/assets/vspl/js/custom.js"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/vspl/css/vspl.css"
@@ -52,6 +71,7 @@ app_license = "mit"
 # ------------------
 # include app icons in desk
 # app_include_icons = "vspl/public/icons.svg"
+#app_include_icons = "vspl/public/images/dummy_logo_vel.png"
 
 # Home Pages
 # ----------
